@@ -1,0 +1,76 @@
+2025-08-15 10:05:21 - Checking if service 'nginx' is running...
+2025-08-15 10:05:21 - Service 'nginx' is down. Restarting...
+2025-08-15 10:05:22 - Service 'nginx' restarted successfully.
+2025-08-15 10:05:22 - Checking disk usage...
+2025-08-15 10:05:22 - Disk usage is 85%, exceeding threshold 80%. Cleaning /tmp...
+2025-08-15 10:05:23 - Temporary files cleaned.
+2025-08-15 10:05:23 - Rebooting EC2 instance i-0123456789abcdef0 in region us-east-1...
+2025-08-15 10:05:24 - Reboot command sent for i-0123456789abcdef0.
+2025-08-15 10:05:24 - Checking security group for EC2 i-0123456789abcdef0...
+2025-08-15 10:05:25 - Opening port 443/tcp in sg-0a1b2c3d4e5f6g7h...
+2025-08-15 10:05:26 - Port 443/tcp opened successfully.
+2025-08-15 10:16:48 - Checking if service 'nginx' is running...
+2025-08-15 10:16:48 - Service 'nginx' is down. Restarting...
+2025-08-15 10:16:48 - Failed to restart 'nginx'.
+2025-08-15 10:16:49 - Checking disk usage...
+2025-08-15 10:16:49 - Disk usage is normal at 37%.
+2025-08-15 10:16:49 - Rebooting EC2 instance i-0123456789abcdef0 in region us-east-1...
+2025-08-15 10:16:49 - Reboot command sent for i-0123456789abcdef0.
+2025-08-15 10:16:50 - Checking security group for EC2 i-0123456789abcdef0...
+2025-08-15 10:16:50 - Security group not found for instance i-0123456789abcdef0.
+===== Technical Support Bot Started at Fri Aug 15 10:34:21 UTC 2025 =====
+[INFO] Nginx not found. Installing...
+[SUCCESS] Nginx installed and started.
+[INFO] AWS CLI already installed.
+[WARNING] AWS CLI credentials not set. Running 'aws configure'...
+[INFO] Nginx is running.
+[INFO] Disk usage is 38%.
+[ACTION] Sending reboot command to EC2 instance i-04f11322c23ad9fc1...
+[SUCCESS] Reboot command sent.
+[ACTION] Checking security group sg-0e5c6e1080de774e1...
+{
+    "SecurityGroups": [
+        {
+            "GroupId": "sg-0e5c6e1080de774e1",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "sgggggg"
+                }
+            ],
+            "VpcId": "vpc-01266adf9e51ffc37",
+            "SecurityGroupArn": "arn:aws:ec2:us-east-1:543808515815:security-group/sg-0e5c6e1080de774e1",
+            "OwnerId": "543808515815",
+            "GroupName": "sgggggg",
+            "Description": "allow",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        }
+    ]
+}
+===== Technical Support Bot Finished at Fri Aug 15 10:38:42 UTC 2025 =====
+===== Technical Support Bot Finished at Fri Aug 15 10:38:42

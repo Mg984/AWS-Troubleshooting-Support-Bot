@@ -1,0 +1,46 @@
+{
+  "ticket_id": "INC-2025-0815-001",
+  "title": "Service Outage on AWS EC2 Instance",
+  "reported_by": "Automated Technical Support Bot",
+  "priority": "High",
+  "status": "Open",
+  "environment": {
+    "instance_id": "i-04f11322c23ad9fc1",
+    "region": "us-east-1",
+    "os": "Ubuntu 20.04 LTS",
+    "monitored_services": ["nginx", "AWS CLI Security Group", "Disk Usage"]
+  },
+  "problems_detected": [
+    {
+      "timestamp": "2025-08-15T10:16:48Z",
+      "issue": "Nginx service missing",
+      "details": "Service 'nginx' was down. Restart attempt failed with error: Unit nginx.service not found.",
+      "impact": "Web application unavailable to users.",
+      "status": "Pending fix"
+    },
+    {
+      "timestamp": "2025-08-15T10:16:50Z",
+      "issue": "AWS CLI credentials not configured",
+      "details": "Unable to run 'aws ec2' commands due to missing credentials. Suggested fix: Run 'aws configure' to set up access keys.",
+      "impact": "Unable to verify security group settings or trigger automated reboot.",
+      "status": "Pending fix"
+    },
+    {
+      "timestamp": "2025-08-15T10:38:42Z",
+      "issue": "Instance powered off unexpectedly",
+      "details": "System shutdown occurred before troubleshooting and log uploads to GitHub could be completed.",
+      "impact": "Loss of live troubleshooting capability.",
+      "status": "Resolved - Restarted instance"
+    }
+  ],
+  "next_steps": [
+    "Install nginx package: sudo apt update && sudo apt install nginx -y",
+    "Configure AWS CLI with proper IAM user credentials: aws configure",
+    "Enable CloudWatch Logs or persist local logs in /var/log for post-shutdown analysis",
+    "Re-run support bot and verify services before pushing updates to GitHub"
+  ],
+  "created_at": "2025-08-15T10:40:00Z"
+}
+
+
+
